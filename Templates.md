@@ -1,12 +1,3 @@
-## config.py
-
-This is a template for the bot's configuration file. It should be put in a file called `config.py` in the bot's root.
-
-```python
-prefix = "prefix"
-token = "token"
-```
-
 ## Cogs
 
 This is a template used to make new cogs. It should be copied into a new file under the `extensions/` folder. It will automatically be added during launch.
@@ -36,4 +27,13 @@ def setup(bot):
 // Unload extension
 def teardown(bot):
     bot.remove_cog('Template')
+```
+
+## Configuration
+
+This is a template for the bot's configuration file. It should be put in a file called `config.py` in the bot's root.
+
+```python
+prefix = "prefix"
+token = "token"
 ```
