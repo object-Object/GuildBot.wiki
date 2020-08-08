@@ -18,7 +18,7 @@ class Template(commands.Cog):
     # How to do commands in cogs
     @commands.command()
     async def message(self, ctx):
-        ctx.send("...")
+        await ctx.send("...")
 
 # Load extension
 def setup(bot):
@@ -26,7 +26,7 @@ def setup(bot):
 
 # Unload extension
 def teardown(bot):
-    bot.remove_cog('Template')
+    bot.remove_cog("Template")
 ```
 
 ## Configuration
