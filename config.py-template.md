@@ -1,4 +1,4 @@
-The following is a template for the bot's configuration file, `config.py`:
+Following is a template for the bot's configuration file, `config.py`:
 ```python
 prefix = "prefix"
 token = "token"
