@@ -10,21 +10,21 @@ class Template(commands.Cog):
     def __init__(self, bot):
         self.bot = bot
 
-    // How to do events
+    # How to do events
     @commands.Cog.listener()
     async def on_message(self, message):
         print(message.content)
     
-    // How to do commands in cogs
+    # How to do commands in cogs
     @commands.command()
     async def message(self, ctx):
         ctx.send("...")
 
-// Load extension
+# Load extension
 def setup(bot):
     bot.add_cog(Template(bot))
 
-// Unload extension
+# Unload extension
 def teardown(bot):
     bot.remove_cog('Template')
 ```
