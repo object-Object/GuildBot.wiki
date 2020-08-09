@@ -5,3 +5,9 @@
   * For example:
 
     ![](https://i.imgur.com/N7Um3xs.png)
+  * List of error titles:
+
+    | Title | Use case |
+    |-|-|
+    | Command couldn't be run! | A pre-command check fails and the command's code is not executed. |
+    | Command failed! | Something goes wrong while the command's code is being executed. |
