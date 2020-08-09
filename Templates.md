@@ -34,6 +34,7 @@ def teardown(bot):
 This is a template for the bot's configuration file. It should be put in a file called `config.py` in the bot's root.
 
 ```python
-prefix = "prefix"
-token = "token"
+prefix = "/"
+token = "your-discord-token"
+db = "guildbot.db"
 ```
