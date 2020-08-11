@@ -34,7 +34,10 @@ def teardown(bot):
 This is a template for the bot's configuration file. It should be put in a file called `config.py` in the bot's root.
 
 ```python
-prefix = "/"
-token = "your-discord-token"
-db = "guildbot.db"
+prefix = "/"  # command prefix
+token = "token"  # Discord bot token
+db="guildbot.db"  # name of the sqlite3 database
+allowed_thread_categories=["partners", "threads", "trustees"]  # names of categories that can have threads started in them (lower case)
+archive_category="archive"  # name of the archive category (lower case)
+trustee_role="Trustee"  # name of the trustee role (case sensitive)
 ```
