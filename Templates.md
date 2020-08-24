@@ -36,11 +36,9 @@ This is a template for the bot's configuration file. It should be put in a file 
 ```python
 prefix = "/"  # command prefix
 token = "token"  # Discord bot token
-allowed_thread_categories=["partners", "threads", "trustees"]  # names of categories that can have threads started in them (lower case)
-archive_category="archive"  # name of the archive category (lower case)
-trustee_role="Trustee"  # name of the trustee role (case sensitive)
 db_user="guildbot" # name of postgreSQL user
 db_pass="gu1ldb0t" # password of the above user
 db_host="127.0.0.1" # the ip address, localhost
 db_name="guildbot" # name of database
+settings_filename="settings.json"
 ```
